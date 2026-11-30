@@ -995,10 +995,73 @@
    "url": "https://www.mpa.gov.sg/media-centre/details/dec-notices-to-mariners-no-73-to-81",
    "note": "",
    "at": "2026-11-30T21:16+09:00"
+  },
+  "c863950f391d": {
+   "outcome": "queued",
+   "url": "https://www.gov.uk/government/publications/min-732-mf-amendment-3-guidance-for-shipowners-fishing-vessel-owners-seafarers-and-fishers-affected-by-the-conflict-in-the-middle-east",
+   "note": "",
+   "at": "2026-12-01T06:38+09:00"
+  },
+  "54130f9a1945": {
+   "outcome": "queued",
+   "url": "https://www.gov.uk/government/news/free-training-to-support-seafarers-drive-out-on-board-bullying-and-assault",
+   "note": "",
+   "at": "2026-12-01T06:38+09:00"
+  },
+  "72ddec4172c8": {
+   "outcome": "queued",
+   "url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2026/npl-and-lr-sign-agreement-to-accelerate-maritime-innovation-and-assurance/",
+   "note": "",
+   "at": "2026-12-01T06:38+09:00"
   }
  },
  "leads": [],
  "runs": [
+  {
+   "at": "2026-12-01T06:38+09:00",
+   "step": "collect",
+   "queued": 3,
+   "leads": 0,
+   "per_source": {
+    "mca-notices": {
+     "fetched": 10,
+     "new": 1
+    },
+    "mca-news": {
+     "fetched": 10,
+     "new": 1
+    },
+    "emsa": {
+     "fetched": 3,
+     "new": 0
+    },
+    "mlit": {
+     "fetched": 0,
+     "new": 0
+    },
+    "ec-transport": {
+     "fetched": 1,
+     "new": 0
+    },
+    "mpa-singapore": {
+     "fetched": 3,
+     "new": 0
+    },
+    "dnv": {
+     "fetched": 5,
+     "new": 0
+    },
+    "lloyds-register": {
+     "fetched": 10,
+     "new": 1
+    },
+    "sdir": {
+     "fetched": 10,
+     "new": 0
+    }
+   },
+   "expired": 0
+  },
   {
    "at": "2026-11-30T21:16+09:00",
    "step": "collect",
@@ -5450,51 +5513,6 @@
     "sdir": {
      "fetched": 10,
      "new": 0
-    }
-   },
-   "expired": 0
-  },
-  {
-   "at": "2026-10-28T08:13+09:00",
-   "step": "collect",
-   "queued": 6,
-   "leads": 0,
-   "per_source": {
-    "mca-notices": {
-     "fetched": 10,
-     "new": 1
-    },
-    "mca-news": {
-     "fetched": 10,
-     "new": 0
-    },
-    "emsa": {
-     "fetched": 1,
-     "new": 0
-    },
-    "mlit": {
-     "fetched": 3,
-     "new": 0
-    },
-    "ec-transport": {
-     "fetched": 1,
-     "new": 0
-    },
-    "mpa-singapore": {
-     "fetched": 4,
-     "new": 1
-    },
-    "dnv": {
-     "fetched": 6,
-     "new": 2
-    },
-    "lloyds-register": {
-     "fetched": 10,
-     "new": 1
-    },
-    "sdir": {
-     "fetched": 10,
-     "new": 1
     }
    },
    "expired": 0
