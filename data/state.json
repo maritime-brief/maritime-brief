@@ -1031,10 +1031,67 @@
    "url": "https://www.sdir.no/en/news/ny-kartlosning-lanseres/",
    "note": "",
    "at": "2026-12-02T04:53+09:00"
+  },
+  "079bd15452c3": {
+   "outcome": "queued",
+   "url": "https://www.gov.uk/government/publications/msn-1846-m-amendment-2-mlc-2006-food-and-catering-ships-cooks-and-catering-staff",
+   "note": "",
+   "at": "2026-12-03T10:02+09:00"
+  },
+  "8a80e0410a46": {
+   "outcome": "queued",
+   "url": "https://www.gov.uk/guidance/how-to-apply-for-a-fse-for-deck-and-engineer-officers",
+   "note": "",
+   "at": "2026-12-03T10:02+09:00"
   }
  },
  "leads": [],
  "runs": [
+  {
+   "at": "2026-12-03T10:02+09:00",
+   "step": "collect",
+   "queued": 2,
+   "leads": 0,
+   "per_source": {
+    "mca-notices": {
+     "fetched": 10,
+     "new": 2
+    },
+    "mca-news": {
+     "fetched": 10,
+     "new": 0
+    },
+    "emsa": {
+     "fetched": 3,
+     "new": 0
+    },
+    "mlit": {
+     "fetched": 0,
+     "new": 0
+    },
+    "ec-transport": {
+     "fetched": 0,
+     "new": 0
+    },
+    "mpa-singapore": {
+     "fetched": 3,
+     "new": 0
+    },
+    "dnv": {
+     "fetched": 6,
+     "new": 0
+    },
+    "lloyds-register": {
+     "fetched": 10,
+     "new": 0
+    },
+    "sdir": {
+     "fetched": 10,
+     "new": 0
+    }
+   },
+   "expired": 9
+  },
   {
    "at": "2026-12-03T02:00+09:00",
    "step": "collect",
@@ -5461,51 +5518,6 @@
     },
     "emsa": {
      "fetched": 0,
-     "new": 0
-    },
-    "mlit": {
-     "fetched": 1,
-     "new": 0
-    },
-    "ec-transport": {
-     "fetched": 1,
-     "new": 0
-    },
-    "mpa-singapore": {
-     "fetched": 4,
-     "new": 0
-    },
-    "dnv": {
-     "fetched": 5,
-     "new": 0
-    },
-    "lloyds-register": {
-     "fetched": 10,
-     "new": 0
-    },
-    "sdir": {
-     "fetched": 10,
-     "new": 0
-    }
-   },
-   "expired": 0
-  },
-  {
-   "at": "2026-10-29T18:24+09:00",
-   "step": "collect",
-   "queued": 0,
-   "leads": 0,
-   "per_source": {
-    "mca-notices": {
-     "fetched": 10,
-     "new": 0
-    },
-    "mca-news": {
-     "fetched": 10,
-     "new": 0
-    },
-    "emsa": {
-     "fetched": 1,
      "new": 0
     },
     "mlit": {
