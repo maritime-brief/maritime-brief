@@ -1055,10 +1055,79 @@
    "url": "https://www.gov.uk/government/publications/port-marine-safety-code-compliant-ports",
    "note": "",
    "at": "2026-12-03T19:36+09:00"
+  },
+  "41dc94c1be72": {
+   "outcome": "queued",
+   "url": "https://www.gov.uk/government/publications/mgn-661-mf-navigation-safe-and-responsible-anchoring-and-fishing-practices",
+   "note": "",
+   "at": "2026-12-04T06:09+09:00"
+  },
+  "350803078895": {
+   "outcome": "queued",
+   "url": "https://www.gov.uk/guidance/support-for-maritime-training-smart",
+   "note": "",
+   "at": "2026-12-04T06:09+09:00"
+  },
+  "56c086e1a45e": {
+   "outcome": "queued",
+   "url": "https://www.gov.uk/government/news/stay-coast-clever-this-christmas-call-999-and-ask-for-the-coastguard",
+   "note": "",
+   "at": "2026-12-04T06:09+09:00"
+  },
+  "5cfcb2b47c80": {
+   "outcome": "queued",
+   "url": "https://www.gov.uk/government/case-studies/aerial-dispersant-spray-service-contract-award",
+   "note": "",
+   "at": "2026-12-04T06:09+09:00"
   }
  },
  "leads": [],
  "runs": [
+  {
+   "at": "2026-12-04T06:09+09:00",
+   "step": "collect",
+   "queued": 4,
+   "leads": 0,
+   "per_source": {
+    "mca-notices": {
+     "fetched": 10,
+     "new": 2
+    },
+    "mca-news": {
+     "fetched": 10,
+     "new": 2
+    },
+    "emsa": {
+     "fetched": 3,
+     "new": 0
+    },
+    "mlit": {
+     "fetched": 0,
+     "new": 0
+    },
+    "ec-transport": {
+     "fetched": 0,
+     "new": 0
+    },
+    "mpa-singapore": {
+     "fetched": 3,
+     "new": 0
+    },
+    "dnv": {
+     "fetched": 5,
+     "new": 0
+    },
+    "lloyds-register": {
+     "fetched": 10,
+     "new": 0
+    },
+    "sdir": {
+     "fetched": 10,
+     "new": 0
+    }
+   },
+   "expired": 0
+  },
   {
    "at": "2026-12-03T19:36+09:00",
    "step": "collect",
@@ -5497,51 +5566,6 @@
     },
     "mpa-singapore": {
      "fetched": 5,
-     "new": 1
-    },
-    "dnv": {
-     "fetched": 5,
-     "new": 0
-    },
-    "lloyds-register": {
-     "fetched": 10,
-     "new": 0
-    },
-    "sdir": {
-     "fetched": 10,
-     "new": 0
-    }
-   },
-   "expired": 0
-  },
-  {
-   "at": "2026-10-30T12:22+09:00",
-   "step": "collect",
-   "queued": 2,
-   "leads": 0,
-   "per_source": {
-    "mca-notices": {
-     "fetched": 0,
-     "new": 0
-    },
-    "mca-news": {
-     "fetched": 10,
-     "new": 0
-    },
-    "emsa": {
-     "fetched": 2,
-     "new": 1
-    },
-    "mlit": {
-     "fetched": 0,
-     "new": 0
-    },
-    "ec-transport": {
-     "fetched": 1,
-     "new": 0
-    },
-    "mpa-singapore": {
-     "fetched": 4,
      "new": 1
     },
     "dnv": {
