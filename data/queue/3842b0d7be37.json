@@ -1,0 +1,21 @@
+{
+ "id": "3842b0d7be37",
+ "title": "Coastguard Rescue Service areas and stations",
+ "url": "https://www.gov.uk/government/publications/coastguard-rescue-service-areas-and-stations",
+ "summary": "A list of the Coastguard Rescue Service areas across the UK and the volunteer stations in each of them.",
+ "published": "2026-12-04T08:54:42+00:00",
+ "tier": 1,
+ "lang": "en",
+ "source": {
+  "id": "mca-notices",
+  "name": "英国 海事沿岸警備庁（MCA）通達",
+  "license": "Open Government Licence v3.0",
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "tier": 1,
+  "adaptation_allowed": true
+ },
+ "text": "Use this information to find out what area a HM Coastguard station is in, if you want to volunteer for the service. You will need to know this when filling in your coastguard rescue officer application.\nUpdates to this page\n- Last updated:\n- 4 December 2026\n- Show all updates\n- 4 December 2026\n- Updated the team name from Kyle of Lochalsh to Broadford Coastguard Rescue Team (CRT).\n- 2 July 2026\n- Updated list of active coastguard rescue teams.\n- 10 June 2025\n- Updated Area 14 to include New Quay and Tywyn coastguard rescue teams.\n- 11 November 2024\n- Updated list of active coastguard rescue teams.\n- 20 September 2024\n- Renaming area 10 from south west England to south Devon.\n- 20 August 2024\n- Updates to some of the station names in Area 10.\n- 4 July 2024\n- Area 12 station list updated.\n- 22 February 2024\n- Moved stations Flint, Rhyl and Llandudno to Area 14: north Wales to New Quay, mid-Wales. Removed out of date PDF map.\n- 14 November 2023\n- Nairn station moved from Area 3 to Area 2. Stations also put into alphabetical order to help users navigate content.",
+ "text_enc": "",
+ "fingerprints": [],
+ "queued_at": "2026-12-04T19:48+09:00"
+}
