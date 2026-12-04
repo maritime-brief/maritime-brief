@@ -1097,10 +1097,97 @@
    "url": "https://www.emsa.europa.eu/news-activities/item/5871-5th-cise-open-day-9-december-2026.html",
    "note": "",
    "at": "2026-12-04T19:48+09:00"
+  },
+  "4d802ff1550d": {
+   "outcome": "queued",
+   "url": "https://www.gov.uk/government/publications/min-690-guidance-on-the-mca-oral-examination-booking-the-issue-of-notices-of-eligibility-noes-and-the-online-oral-examination-processes",
+   "note": "",
+   "at": "2026-12-05T02:21+09:00"
+  },
+  "1d88ea0b0445": {
+   "outcome": "queued",
+   "url": "https://transport.ec.europa.eu/news-events/news/commission-welcomes-progress-towards-global-framework-reducing-shipping-emissions-2026-12-04_en",
+   "note": "",
+   "at": "2026-12-05T02:21+09:00"
+  },
+  "513d771dc39b": {
+   "outcome": "queued",
+   "url": "https://www.lr.org/en/knowledge/horizons/november-2026/to-real-world-readiness-lr-drives-practical-advancements-for-nuclear-at-sea/",
+   "note": "",
+   "at": "2026-12-05T02:21+09:00"
+  },
+  "b623250d0b02": {
+   "outcome": "queued",
+   "url": "https://www.lr.org/en/knowledge/horizons/november-2026/the-demand-side-case-scope-3-pressure-and-maritime-decarbonisation-gap/",
+   "note": "",
+   "at": "2026-12-05T02:21+09:00"
+  },
+  "78446b8455a3": {
+   "outcome": "queued",
+   "url": "https://www.lr.org/en/knowledge/horizons/november-2026/why-200000m-lng-carriers-could-be-the-next-step-in-fleet-renewal/",
+   "note": "",
+   "at": "2026-12-05T02:21+09:00"
+  },
+  "778e987d5896": {
+   "outcome": "queued",
+   "url": "https://www.lr.org/en/knowledge/horizons/november-2026/right-survey-right-method-how-remote-delivery-reshapes-mec-assurance/",
+   "note": "",
+   "at": "2026-12-05T02:21+09:00"
+  },
+  "0548d1d7ebc0": {
+   "outcome": "queued",
+   "url": "https://www.sdir.no/en/news/neste-fartoygruppe-omfattes-av-nye-radiokrav/",
+   "note": "",
+   "at": "2026-12-05T02:21+09:00"
   }
  },
  "leads": [],
  "runs": [
+  {
+   "at": "2026-12-05T02:21+09:00",
+   "step": "collect",
+   "queued": 7,
+   "leads": 0,
+   "per_source": {
+    "mca-notices": {
+     "fetched": 10,
+     "new": 1
+    },
+    "mca-news": {
+     "fetched": 10,
+     "new": 0
+    },
+    "emsa": {
+     "fetched": 4,
+     "new": 0
+    },
+    "mlit": {
+     "fetched": 0,
+     "new": 0
+    },
+    "ec-transport": {
+     "fetched": 1,
+     "new": 1
+    },
+    "mpa-singapore": {
+     "fetched": 4,
+     "new": 0
+    },
+    "dnv": {
+     "fetched": 5,
+     "new": 0
+    },
+    "lloyds-register": {
+     "fetched": 10,
+     "new": 4
+    },
+    "sdir": {
+     "fetched": 10,
+     "new": 1
+    }
+   },
+   "expired": 1
+  },
   {
    "at": "2026-12-04T19:48+09:00",
    "step": "collect",
@@ -5513,51 +5600,6 @@
   },
   {
    "at": "2026-10-31T18:16+09:00",
-   "step": "collect",
-   "queued": 0,
-   "leads": 0,
-   "per_source": {
-    "mca-notices": {
-     "fetched": 10,
-     "new": 0
-    },
-    "mca-news": {
-     "fetched": 10,
-     "new": 0
-    },
-    "emsa": {
-     "fetched": 2,
-     "new": 0
-    },
-    "mlit": {
-     "fetched": 0,
-     "new": 0
-    },
-    "ec-transport": {
-     "fetched": 1,
-     "new": 0
-    },
-    "mpa-singapore": {
-     "fetched": 5,
-     "new": 0
-    },
-    "dnv": {
-     "fetched": 5,
-     "new": 0
-    },
-    "lloyds-register": {
-     "fetched": 10,
-     "new": 0
-    },
-    "sdir": {
-     "fetched": 10,
-     "new": 0
-    }
-   },
-   "expired": 0
-  },
-  {
-   "at": "2026-10-31T12:22+09:00",
    "step": "collect",
    "queued": 0,
    "leads": 0,
