@@ -1186,6 +1186,51 @@
  "leads": [],
  "runs": [
   {
+   "at": "2026-12-10T08:41+09:00",
+   "step": "collect",
+   "queued": 0,
+   "leads": 0,
+   "per_source": {
+    "mca-notices": {
+     "fetched": 10,
+     "new": 0
+    },
+    "mca-news": {
+     "fetched": 10,
+     "new": 0
+    },
+    "emsa": {
+     "fetched": 4,
+     "new": 0
+    },
+    "mlit": {
+     "fetched": 0,
+     "new": 0
+    },
+    "ec-transport": {
+     "fetched": 1,
+     "new": 0
+    },
+    "mpa-singapore": {
+     "fetched": 6,
+     "new": 0
+    },
+    "dnv": {
+     "fetched": 6,
+     "new": 0
+    },
+    "lloyds-register": {
+     "fetched": 10,
+     "new": 0
+    },
+    "sdir": {
+     "fetched": 10,
+     "new": 0
+    }
+   },
+   "expired": 0
+  },
+  {
    "at": "2026-12-10T00:27+09:00",
    "step": "collect",
    "queued": 1,
@@ -5624,51 +5669,6 @@
     "mpa-singapore": {
      "fetched": 7,
      "new": 1
-    },
-    "dnv": {
-     "fetched": 5,
-     "new": 0
-    },
-    "lloyds-register": {
-     "fetched": 10,
-     "new": 0
-    },
-    "sdir": {
-     "fetched": 10,
-     "new": 0
-    }
-   },
-   "expired": 0
-  },
-  {
-   "at": "2026-11-05T12:27+09:00",
-   "step": "collect",
-   "queued": 0,
-   "leads": 0,
-   "per_source": {
-    "mca-notices": {
-     "fetched": 10,
-     "new": 0
-    },
-    "mca-news": {
-     "fetched": 10,
-     "new": 0
-    },
-    "emsa": {
-     "fetched": 2,
-     "new": 0
-    },
-    "mlit": {
-     "fetched": 0,
-     "new": 0
-    },
-    "ec-transport": {
-     "fetched": 1,
-     "new": 0
-    },
-    "mpa-singapore": {
-     "fetched": 6,
-     "new": 0
     },
     "dnv": {
      "fetched": 5,
