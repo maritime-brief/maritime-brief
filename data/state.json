@@ -1187,10 +1187,61 @@
    "url": "https://www.dnv.com/news/2026/imo-adopts-amendments-to-the-bwm-convention-and-revises-the-bwms-code/",
    "note": "",
    "at": "2026-12-10T18:56+09:00"
+  },
+  "15f8867c0ca4": {
+   "outcome": "queued",
+   "url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2026/wison-new-energies-receives-lloyds-register-approval-for-100mw-floating-power-data-centre-concept/",
+   "note": "",
+   "at": "2026-12-11T02:16+09:00"
   }
  },
  "leads": [],
  "runs": [
+  {
+   "at": "2026-12-11T02:16+09:00",
+   "step": "collect",
+   "queued": 1,
+   "leads": 0,
+   "per_source": {
+    "mca-notices": {
+     "fetched": 10,
+     "new": 0
+    },
+    "mca-news": {
+     "fetched": 10,
+     "new": 0
+    },
+    "emsa": {
+     "fetched": 4,
+     "new": 0
+    },
+    "mlit": {
+     "fetched": 0,
+     "new": 0
+    },
+    "ec-transport": {
+     "fetched": 1,
+     "new": 0
+    },
+    "mpa-singapore": {
+     "fetched": 5,
+     "new": 0
+    },
+    "dnv": {
+     "fetched": 5,
+     "new": 0
+    },
+    "lloyds-register": {
+     "fetched": 10,
+     "new": 1
+    },
+    "sdir": {
+     "fetched": 10,
+     "new": 0
+    }
+   },
+   "expired": 2
+  },
   {
    "at": "2026-12-10T18:56+09:00",
    "step": "collect",
@@ -5638,51 +5689,6 @@
     "lloyds-register": {
      "fetched": 10,
      "new": 0
-    },
-    "sdir": {
-     "fetched": 10,
-     "new": 0
-    }
-   },
-   "expired": 0
-  },
-  {
-   "at": "2026-11-06T07:24+09:00",
-   "step": "collect",
-   "queued": 2,
-   "leads": 0,
-   "per_source": {
-    "mca-notices": {
-     "fetched": 10,
-     "new": 1
-    },
-    "mca-news": {
-     "fetched": 10,
-     "new": 0
-    },
-    "emsa": {
-     "fetched": 0,
-     "new": 0
-    },
-    "mlit": {
-     "fetched": 0,
-     "new": 0
-    },
-    "ec-transport": {
-     "fetched": 1,
-     "new": 0
-    },
-    "mpa-singapore": {
-     "fetched": 7,
-     "new": 0
-    },
-    "dnv": {
-     "fetched": 5,
-     "new": 0
-    },
-    "lloyds-register": {
-     "fetched": 10,
-     "new": 1
     },
     "sdir": {
      "fetched": 10,
