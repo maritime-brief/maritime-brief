@@ -1193,10 +1193,61 @@
    "url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2026/wison-new-energies-receives-lloyds-register-approval-for-100mw-floating-power-data-centre-concept/",
    "note": "",
    "at": "2026-12-11T02:16+09:00"
+  },
+  "56b412607e96": {
+   "outcome": "queued",
+   "url": "https://www.mpa.gov.sg/media-centre/details/no-26-of-2026-update-3-advisory-for-srs-operating-in-the-strait-of-hormuz-persian-gulf-gulf-of-oman-arabian-sea-red-sea-and-gulf-of-aden",
+   "note": "",
+   "at": "2026-12-11T20:07+09:00"
   }
  },
  "leads": [],
  "runs": [
+  {
+   "at": "2026-12-11T20:07+09:00",
+   "step": "collect",
+   "queued": 1,
+   "leads": 0,
+   "per_source": {
+    "mca-notices": {
+     "fetched": 10,
+     "new": 0
+    },
+    "mca-news": {
+     "fetched": 10,
+     "new": 0
+    },
+    "emsa": {
+     "fetched": 4,
+     "new": 0
+    },
+    "mlit": {
+     "fetched": 0,
+     "new": 0
+    },
+    "ec-transport": {
+     "fetched": 1,
+     "new": 0
+    },
+    "mpa-singapore": {
+     "fetched": 5,
+     "new": 1
+    },
+    "dnv": {
+     "fetched": 5,
+     "new": 0
+    },
+    "lloyds-register": {
+     "fetched": 10,
+     "new": 0
+    },
+    "sdir": {
+     "fetched": 10,
+     "new": 0
+    }
+   },
+   "expired": 3
+  },
   {
    "at": "2026-12-11T10:57+09:00",
    "step": "collect",
@@ -5648,51 +5699,6 @@
     "sdir": {
      "fetched": 10,
      "new": 1
-    }
-   },
-   "expired": 0
-  },
-  {
-   "at": "2026-11-06T18:29+09:00",
-   "step": "collect",
-   "queued": 2,
-   "leads": 0,
-   "per_source": {
-    "mca-notices": {
-     "fetched": 10,
-     "new": 1
-    },
-    "mca-news": {
-     "fetched": 10,
-     "new": 0
-    },
-    "emsa": {
-     "fetched": 2,
-     "new": 0
-    },
-    "mlit": {
-     "fetched": 1,
-     "new": 1
-    },
-    "ec-transport": {
-     "fetched": 1,
-     "new": 0
-    },
-    "mpa-singapore": {
-     "fetched": 7,
-     "new": 0
-    },
-    "dnv": {
-     "fetched": 4,
-     "new": 0
-    },
-    "lloyds-register": {
-     "fetched": 10,
-     "new": 0
-    },
-    "sdir": {
-     "fetched": 10,
-     "new": 0
     }
    },
    "expired": 0
