@@ -1,0 +1,21 @@
+{
+ "id": "ed166b006c25",
+ "title": "Advice Note 1034 Navigational warning reporting and broadcasting hazards at sea",
+ "url": "https://www.gov.uk/government/publications/advice-note-1034-navigational-warning-reporting-and-broadcasting-hazards-at-sea",
+ "summary": "Information on the structure and management for the provision of navigational warnings, the types of hazards that need reporting at sea and how to report them",
+ "published": "2026-12-18T11:50:03+00:00",
+ "tier": 1,
+ "lang": "en",
+ "source": {
+  "id": "mca-notices",
+  "name": "英国 海事沿岸警備庁（MCA）通達",
+  "license": "Open Government Licence v3.0",
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "tier": 1,
+  "adaptation_allowed": true
+ },
+ "text": "Advice Note 1034 Navigational warning reporting and broadcasting hazards at sea\nInformation on the structure and management for the provision of navigational warnings, the types of hazards that need reporting at sea and how to report them\nDocuments\nDetails\nThe Maritime and Coastguard Agency (MCA) is responsible for broadcasting the warnings issued by the UK Hydrographic Office (UKHO) to vessels at sea.\nRadio broadcasts are made about known and potential risks.\nThis document outlines:\n- The co-ordination of the UK’s Navigational Warning Service\n- How and when warnings are broadcast\n- What kind of activities require a warning\n- How to inform UKHO that a hazard requires a navigational warning",
+ "text_enc": "",
+ "fingerprints": [],
+ "queued_at": "2026-12-19T00:16+09:00"
+}
