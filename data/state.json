@@ -1331,10 +1331,61 @@
    "url": "https://www.sdir.no/en/news/safe-entry-into-tanks-and-enclosed-spaces/",
    "note": "",
    "at": "2026-12-21T18:37+09:00"
+  },
+  "127815721e11": {
+   "outcome": "queued",
+   "url": "https://www.dnv.com/news/2026/dnv-awards-first-aros-class-notations-to-reach-subsea-vessels/",
+   "note": "",
+   "at": "2026-12-22T03:10+09:00"
   }
  },
  "leads": [],
  "runs": [
+  {
+   "at": "2026-12-22T03:10+09:00",
+   "step": "collect",
+   "queued": 1,
+   "leads": 0,
+   "per_source": {
+    "mca-notices": {
+     "fetched": 10,
+     "new": 0
+    },
+    "mca-news": {
+     "fetched": 10,
+     "new": 0
+    },
+    "emsa": {
+     "fetched": 4,
+     "new": 0
+    },
+    "mlit": {
+     "fetched": 0,
+     "new": 0
+    },
+    "ec-transport": {
+     "fetched": 2,
+     "new": 0
+    },
+    "mpa-singapore": {
+     "fetched": 4,
+     "new": 0
+    },
+    "dnv": {
+     "fetched": 9,
+     "new": 1
+    },
+    "lloyds-register": {
+     "fetched": 10,
+     "new": 0
+    },
+    "sdir": {
+     "fetched": 10,
+     "new": 0
+    }
+   },
+   "expired": 3
+  },
   {
    "at": "2026-12-21T18:37+09:00",
    "step": "collect",
@@ -5789,51 +5840,6 @@
     }
    },
    "expired": 3
-  },
-  {
-   "at": "2026-11-17T18:36+09:00",
-   "step": "collect",
-   "queued": 0,
-   "leads": 0,
-   "per_source": {
-    "mca-notices": {
-     "fetched": 10,
-     "new": 0
-    },
-    "mca-news": {
-     "fetched": 10,
-     "new": 0
-    },
-    "emsa": {
-     "fetched": 2,
-     "new": 0
-    },
-    "mlit": {
-     "fetched": 0,
-     "new": 0
-    },
-    "ec-transport": {
-     "fetched": 1,
-     "new": 0
-    },
-    "mpa-singapore": {
-     "fetched": 6,
-     "new": 0
-    },
-    "dnv": {
-     "fetched": 5,
-     "new": 0
-    },
-    "lloyds-register": {
-     "fetched": 10,
-     "new": 0
-    },
-    "sdir": {
-     "fetched": 10,
-     "new": 0
-    }
-   },
-   "expired": 2
   }
  ]
 }
