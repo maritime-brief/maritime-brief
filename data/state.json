@@ -1379,10 +1379,61 @@
    "url": "https://www.mpa.gov.sg/media-centre/details/jan-2027-notices-to-mariners-no-1-to-10",
    "note": "",
    "at": "2026-12-30T18:51+09:00"
+  },
+  "497f6bc6572e": {
+   "outcome": "queued",
+   "url": "https://www.mpa.gov.sg/media-centre/details/port-marine-circular-no-01-of-2027-list-of-active-port-marine-circulars",
+   "note": "",
+   "at": "2027-01-01T01:42+09:00"
   }
  },
  "leads": [],
  "runs": [
+  {
+   "at": "2027-01-01T01:42+09:00",
+   "step": "collect",
+   "queued": 1,
+   "leads": 0,
+   "per_source": {
+    "mca-notices": {
+     "fetched": 10,
+     "new": 0
+    },
+    "mca-news": {
+     "fetched": 10,
+     "new": 0
+    },
+    "emsa": {
+     "fetched": 5,
+     "new": 0
+    },
+    "mlit": {
+     "fetched": 0,
+     "new": 0
+    },
+    "ec-transport": {
+     "fetched": 2,
+     "new": 0
+    },
+    "mpa-singapore": {
+     "fetched": 4,
+     "new": 1
+    },
+    "dnv": {
+     "fetched": 9,
+     "new": 0
+    },
+    "lloyds-register": {
+     "fetched": 10,
+     "new": 0
+    },
+    "sdir": {
+     "fetched": 10,
+     "new": 0
+    }
+   },
+   "expired": 0
+  },
   {
    "at": "2026-12-31T18:50+09:00",
    "step": "collect",
@@ -5837,51 +5888,6 @@
     }
    },
    "expired": 1
-  },
-  {
-   "at": "2026-11-28T03:25+09:00",
-   "step": "collect",
-   "queued": 0,
-   "leads": 0,
-   "per_source": {
-    "mca-notices": {
-     "fetched": 10,
-     "new": 0
-    },
-    "mca-news": {
-     "fetched": 10,
-     "new": 0
-    },
-    "emsa": {
-     "fetched": 3,
-     "new": 0
-    },
-    "mlit": {
-     "fetched": 1,
-     "new": 0
-    },
-    "ec-transport": {
-     "fetched": 1,
-     "new": 0
-    },
-    "mpa-singapore": {
-     "fetched": 2,
-     "new": 0
-    },
-    "dnv": {
-     "fetched": 5,
-     "new": 0
-    },
-    "lloyds-register": {
-     "fetched": 10,
-     "new": 0
-    },
-    "sdir": {
-     "fetched": 10,
-     "new": 0
-    }
-   },
-   "expired": 0
   }
  ]
 }
